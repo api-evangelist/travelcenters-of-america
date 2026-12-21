@@ -89,7 +89,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Travelcenters Of America Agentic Access](https://apis.io/agentic-access/travelcenters-of-america/travelcenters-of-america-agentic-access/)
+- [TravelCenters of America Agentic Access](https://apis.io/agentic-access/travelcenters-of-america/travelcenters-of-america-agentic-access/)
 
 #### JSON Schema (1)
 
@@ -101,7 +101,7 @@ The data models the API reads and writes.
 
 Data models expressed in JSON Structure.
 
-- [Travelcenters Of America Location Structure](https://apis.io/json-structure/travelcenters-of-america/travelcenters-of-america-location-structure/)
+- [TravelCenters of America Location Structure](https://apis.io/json-structure/travelcenters-of-america/travelcenters-of-america-location-structure/)
 
 #### JSON-LD (1)
 
@@ -119,8 +119,8 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Travelcenters Of America Get Parking Availability Example](https://apis.io/examples/travelcenters-of-america/travelcenters-of-america-get-parking-availability-example/)
-- [Travelcenters Of America List Locations Example](https://apis.io/examples/travelcenters-of-america/travelcenters-of-america-list-locations-example/)
+- [TravelCenters of America Get Parking Availability Example](https://apis.io/examples/travelcenters-of-america/travelcenters-of-america-get-parking-availability-example/)
+- [TravelCenters of America List Locations Example](https://apis.io/examples/travelcenters-of-america/travelcenters-of-america-list-locations-example/)
 
 #### Collections (7)
 
@@ -145,26 +145,26 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Travelcenters Of America Authentication](https://apis.io/security/travelcenters-of-america/travelcenters-of-america-authentication/)
-- [Travelcenters Of America Domain Security](https://apis.io/security/travelcenters-of-america/travelcenters-of-america-domain-security/)
+- [TravelCenters of America Authentication](https://apis.io/security/travelcenters-of-america/travelcenters-of-america-authentication/)
+- [TravelCenters of America Domain Security](https://apis.io/security/travelcenters-of-america/travelcenters-of-america-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Travelcenters Of America Plans Pricing](https://apis.io/plans/travelcenters-of-america/travelcenters-of-america-plans-pricing/)
+- [TravelCenters of America Plans Pricing](https://apis.io/plans/travelcenters-of-america/travelcenters-of-america-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Travelcenters Of America Rate Limits](https://apis.io/rate-limits/travelcenters-of-america/travelcenters-of-america-rate-limits/)
+- [TravelCenters of America Rate Limits](https://apis.io/rate-limits/travelcenters-of-america/travelcenters-of-america-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Travelcenters Of America Finops](https://apis.io/finops/travelcenters-of-america/travelcenters-of-america-finops/)
+- [TravelCenters of America Finops](https://apis.io/finops/travelcenters-of-america/travelcenters-of-america-finops/)
 
 ## Where to find this API
 
@@ -173,21 +173,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.ta-petro.com/)
 - [Documentation](https://developer.accessta.com/)
 - [Blog](https://www.ta-petro.com/newsroom/)
+- [Terms of service](https://www.ta-petro.com/terms-conditions-web/)
+- [Privacy policy](https://www.ta-petro.com/privacy-policy-web/)
 
 ## API Evangelist rating
 
-**Kin Score 33.2** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 32.7** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 59.9 |
+| Contract quality | 65.3 |
 | Contract governance | 27.3 |
-| Operational transparency | 7.9 |
+| Operational transparency | 7.1 |
 | Developer ergonomics | 14.3 |
-| Access clarity | 21.1 |
+| Access clarity | 17.0 |
 
-**Agent readiness 20.7** — agent-aware
+**Agent readiness 27.4** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -197,7 +199,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | na |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -210,8 +212,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/travelcenters-of-america/](https://apis.io/providers/travelcenters-of-america/).
 
